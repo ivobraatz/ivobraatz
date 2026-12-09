@@ -2,7 +2,8 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Ivo Braatz — Software Engineer" />
 </div>
 <div align="center">
-  <a href="https://www.braatz.com.br/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-0d1117?style=for-the-badge&logo=vercel&logoColor=F04F64" alt="Portfólio" /></a>
+  <a href="https://ivobraatz.github.io"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-0d1117?style=for-the-badge&logo=githubpages&logoColor=F04F64" alt="Portfólio" /></a>
+  <a href="https://instagram.com/builtby.ivo"><img src="https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=F04F64" alt="Instagram @builtby.ivo" /></a>
   <a href="https://www.linkedin.com/in/ivobraatz"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=F04F64" alt="LinkedIn" /></a>
   <a href="mailto:braatzivo@hotmail.com"><img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=microsoftoutlook&logoColor=F04F64" alt="E-mail" /></a>
   <a href="https://github.com/ivobraatz?tab=followers"><img src="https://img.shields.io/github/followers/ivobraatz?style=for-the-badge&logo=github&label=SEGUIR&labelColor=0d1117&color=F04F64" alt="Seguidores no GitHub" /></a>
@@ -12,14 +13,26 @@
 
 ## Olá, eu sou o Ivo `👋`
 
-Sou engenheiro de software e gosto de transformar ideias em produtos que realmente chegam às pessoas. Trabalho de ponta a ponta — da arquitetura e das APIs à interface, ao mobile e ao deploy — com atenção especial a código simples, experiências cuidadosas e soluções que continuam boas depois da primeira entrega.
+Sou desenvolvedor full stack e gosto de transformar ideias em produtos que realmente chegam às pessoas. Trabalho de ponta a ponta — da modelagem do banco e das APIs à interface, ao mobile e ao deploy — e opero três plataformas SaaS em produção. Também compartilho o que aprendo em carrosséis no Instagram: [@builtby.ivo](https://instagram.com/builtby.ivo).
 
 ```text
-> foco atual     produtos digitais completos e sistemas bem arquitetados
-> construindo    aplicações web, APIs e experiências cross-platform
+> foco atual     produtos SaaS multi-tenant e sistemas sob medida
+> stack          C#/.NET, TypeScript, React, Next.js, Flutter
 > princípio      clareza antes de complexidade; produto antes de vaidade
-> localização    Brasil
+> localização    Blumenau / Timbó, SC · remoto ou híbrido
 ```
+
+## Projetos em produção
+
+| Projeto | O que é | Stack |
+|:---|:---|:---|
+| [**DataRunner**](https://datarunner.app) | Relatórios SQL agendados e monitoramento com agent para Windows e Linux; 20 tipos de banco. | .NET · Next.js · PostgreSQL · Redis |
+| [**RHFlex**](https://rhflex.com.br) | Controle de ponto multi-tenant com app offline-first, geofence e biometria. | .NET · Next.js · Flutter · Stripe |
+| [**MetriFree**](https://metrifree.com) | Gestão de redes sociais com calendário editorial e conectores para 17 redes. | TypeScript · Fastify · Vue 3 · Claude API |
+| [**Pitwall**](https://github.com/ivobraatz/pitwall) | Open source de suporte e rastreamento de erros, ligando cada chamado ao stack trace. | C#/.NET · TypeScript |
+| [**Amanda Beatriz**](https://amanda-beatriz-nail-designer.vercel.app) | Site de links e agendamento pelo WhatsApp para uma nail designer. | Vercel |
+
+Veja todos com prints no [portfólio](https://ivobraatz.github.io).
 
 ## O que eu levo para cada projeto
 
@@ -33,11 +46,11 @@ Sou engenheiro de software e gosto de transformar ideias em produtos que realmen
 
 ### Backend & dados
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres&theme=dark" alt="C Sharp, .NET e PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,postgres,redis&theme=dark" alt="C Sharp, .NET, Node.js, PostgreSQL e Redis" />
 
 ### Web & mobile
 
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,flutter&theme=dark" alt="TypeScript, Next.js, React e Flutter" />
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,vue,tailwind,flutter&theme=dark" alt="TypeScript, Next.js, React, Vue, Tailwind e Flutter" />
 
 ### Ferramentas & infraestrutura
 
