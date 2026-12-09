@@ -22,17 +22,13 @@ Sou desenvolvedor full stack e gosto de transformar ideias em produtos que realm
 > localização    Blumenau / Timbó, SC · remoto ou híbrido
 ```
 
-## Projetos em produção
+## Meus 3 SaaS em produção
 
-| Projeto | O que é | Stack |
-|:---|:---|:---|
-| [**DataRunner**](https://datarunner.app) | Relatórios SQL agendados e monitoramento com agent para Windows e Linux; 20 tipos de banco. | .NET · Next.js · PostgreSQL · Redis |
-| [**RHFlex**](https://rhflex.com.br) | Controle de ponto multi-tenant com app offline-first, geofence e biometria. | .NET · Next.js · Flutter · Stripe |
-| [**MetriFree**](https://metrifree.com) | Gestão de redes sociais com calendário editorial e conectores para 17 redes. | TypeScript · Fastify · Vue 3 · Claude API |
-| [**Pitwall**](https://github.com/ivobraatz/pitwall) | Open source de suporte e rastreamento de erros, ligando cada chamado ao stack trace. | C#/.NET · TypeScript |
-| [**Amanda Beatriz**](https://amanda-beatriz-nail-designer.vercel.app) | Site de links e agendamento pelo WhatsApp para uma nail designer. | Vercel |
+<a href="https://datarunner.app"><img src="./assets/card-datarunner.svg" width="100%" alt="DataRunner — relatórios SQL agendados e monitoramento de bancos" /></a>
+<a href="https://rhflex.com.br"><img src="./assets/card-rhflex.svg" width="100%" alt="RHFlex — controle de ponto multi-tenant" /></a>
+<a href="https://metrifree.com"><img src="./assets/card-metrifree.svg" width="100%" alt="MetriFree — gestão de redes sociais" /></a>
 
-Veja todos com prints no [portfólio](https://ivobraatz.github.io).
+Também: [**Pitwall**](https://github.com/ivobraatz/pitwall), suporte e rastreamento de erros open source, e o site de agendamento da [**Amanda Beatriz**](https://amanda-beatriz-nail-designer.vercel.app). Veja tudo no [portfólio](https://ivobraatz.github.io).
 
 ## O que eu levo para cada projeto
 
